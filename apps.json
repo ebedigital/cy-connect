@@ -1,0 +1,8 @@
+[
+{"id":"inspection","name":"Yacht Inspection","desc":"Weekly & Monthly","url":"https://ebedigital.github.io/yacht-inspection/"},
+{"id":"service","name":"Service Manager","desc":"Service & maintenance","url":""},
+{"id":"logs","name":"Daily Logs","desc":"Compliance monitoring","url":""},
+{"id":"sourcing","name":"Smart Sourcing","desc":"Products & vendors","url":""},
+{"id":"jobtread","name":"JobTread","desc":"Job management","url":"https://app.jobtread.com/"},
+{"id":"more","name":"More Apps","desc":"Future applications","url":""}
+]
